@@ -50,6 +50,17 @@ An OpenEnv reinforcement-learning environment where an AI agent manages a simula
 </td>
 <td width="50%" valign="top">
 
+### 📦 [pkgprint](https://github.com/Rishabh55122/pkgprint) · [PyPI](https://pypi.org/project/pkgprint/)
+
+Published Python library for print & packaging math — CLI preflight checks, SVG box dielines, CMYK/WCAG tools. 246 tests, CI, zero-dependency core. `pip install pkgprint`
+
+`Python` `CLI` `PyPI` `Open Source`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🔑 [KeyPilot](https://github.com/Rishabh55122/keypilot) · [Live demo](https://rishabh55122.github.io/keypilot/)
 
 A lightweight, single-file AI API playground to connect, test and chat with LLMs across OpenAI-compatible providers. Paste a key, test the connection, start chatting — no install.
@@ -57,8 +68,6 @@ A lightweight, single-file AI API playground to connect, test and chat with LLMs
 `JavaScript` `LLM APIs` `GitHub Pages`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📊 [Samsung Global Performance](https://github.com/Rishabh55122/Samsung-Global-Performance)
@@ -66,15 +75,6 @@ A lightweight, single-file AI API playground to connect, test and chat with LLMs
 Interactive Power BI dashboard analysing sales, product performance, global markets and marketing campaign effectiveness across a multi-table dataset, with documentation and screenshots.
 
 `Power BI` `DAX` `Data Modelling`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏦 [Global Banking Analytics](https://github.com/Rishabh55122/Global-Banking-Analytics-PowerBI)
-
-Power BI dashboard for global banking performance — customer segments, financial metrics and customer risk across three major banks, with DAX measures and documentation.
-
-`Power BI` `DAX` `Risk Analytics`
 
 </td>
 </tr>

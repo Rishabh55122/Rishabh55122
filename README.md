@@ -5,7 +5,7 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-designbyrishabh.online-F5B041?style=for-the-badge&logo=googlechrome&logoColor=black)](https://www.designbyrishabh.online/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rishabh-chaudhary-4536262ab/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishabh-4536262ab/)
 [![Location](https://img.shields.io/badge/Kurukshetra-India-0E7490?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
